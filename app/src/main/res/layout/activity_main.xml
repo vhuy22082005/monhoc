@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtTieuDe_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="QUẢN LÝ DỮ LIỆU"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="12dp" />
+    <TextView
+        android:id="@+id/txtTenmonhoc_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tên môn học"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp" />
+
+    <EditText
+        android:id="@+id/edtInput1_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập tên môn học" />
+
+    <TextView
+        android:id="@+id/txtSotinchi_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Số tín chỉ"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp" />
+    <EditText
+        android:id="@+id/edtInput2_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nhập số tín chỉ" />
+
+    <RadioGroup
+        android:id="@+id/rgLoai_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="12dp">
+
+        <RadioButton
+            android:id="@+id/rbOpt1_2108"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bắt buộc"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rbOpt2_2108"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tự chọn"
+            android:layout_marginStart="24dp" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnDangKy_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Đăng ký" />
+
+    <TextView
+        android:id="@+id/txtNhanKetQua_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="KẾT QUẢ:"
+        android:textStyle="bold"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/txtKetQua_2108"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Chưa có dữ liệu"
+        android:textSize="16sp"
+        android:textColor="#1976D2" />
+    <TextView
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:layout_marginTop="16dp"
+         android:text="DANH SÁCH ĐÃ LƯU:"
+         android:textStyle="bold"
+         android:textSize="16sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+          android:id="@+id/rcvDanhSach_2108"
+          android:layout_width="match_parent"
+          android:layout_height="0dp"
+          android:layout_weight="1"
+          android:layout_marginTop="8dp" />
+</LinearLayout>
