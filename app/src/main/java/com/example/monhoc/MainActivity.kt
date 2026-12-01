@@ -81,7 +81,7 @@ class MainActivity : AppCompatActivity() {
         val loaiChon =
             if (b.rbOpt12108.isChecked) b.rbOpt12108.text.toString()
                 else b.rbOpt22108.text.toString()
-            danhSach_2108.add(Monhoc(tenmonhoc,sotinchi , loaiChon))
+            danhSach_2108.add(Monhoc(tenmonhoc,sotinchi, loaiChon))
             adapter_2108.notifyItemInserted(danhSach_2108.size - 1)
 
              b.txtKetQua2108.text = "Thông tin: $tenmonhoc | $sotinchi | $loaiChon"
